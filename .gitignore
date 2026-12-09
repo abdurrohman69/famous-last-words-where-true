@@ -1,0 +1,7 @@
+*-kit/
+*.tar.gz
+muse-usage*.jsonl
+prompt-*.txt
+STEP4.md
+candidates-log.md
+__pycache__/
